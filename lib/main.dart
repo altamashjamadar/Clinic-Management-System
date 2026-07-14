@@ -51,7 +51,7 @@ class _ClinicWebAppState extends State<ClinicWebApp> {
     overscroll: false,
         ),
         debugShowCheckedModeBanner: false,
-        title: 'Clinic Web',
+        title: 'Clinic Management System',
           theme: ThemeData(
             useMaterial3: true,
             colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
